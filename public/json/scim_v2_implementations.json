@@ -529,7 +529,79 @@
             "open_source": "Yes",
             "license": "Apache-2.0",
             "developer": "Yaal Coop",
-            "link": "https://github.com/yaal-coop/scim2-models"
+            "link": "https://scim2-models.readthedocs.io"
+        },
+        {
+            "project_name": "scim2-client",
+            "client": "Yes",
+            "server": "No",
+            "open_source": "Yes",
+            "license": "Apache-2.0",
+            "developer": "Yaal Coop",
+            "link": "https://scim2-client.readthedocs.io"
+        },
+        {
+            "project_name": "scim2-cli",
+            "client": "Yes",
+            "server": "No",
+            "open_source": "Yes",
+            "license": "Apache-2.0",
+            "developer": "Yaal Coop",
+            "link": "https://scim2-cli.readthedocs.io"
+        },
+        {
+            "project_name": "scim2-tester",
+            "client": "Yes",
+            "server": "No",
+            "open_source": "Yes",
+            "license": "Apache-2.0",
+            "developer": "Yaal Coop",
+            "link": "https://scim2-tester.readthedocs.io"
+        },
+        {
+            "project_name": "scim2-server",
+            "client": "No",
+            "server": "Yes",
+            "open_source": "Yes",
+            "license": "Apache-2.0",
+            "developer": "Yaal Coop",
+            "link": "https://scim2-server.readthedocs.io"
+        },
+        {
+            "project_name": "scim2-django",
+            "client": "No",
+            "server": "Yes",
+            "open_source": "Yes",
+            "license": "Apache-2.0",
+            "developer": "Yaal Coop",
+            "link": "https://scim2-django.readthedocs.io"
+        },
+        {
+            "project_name": "scim2-flask",
+            "client": "No",
+            "server": "Yes",
+            "open_source": "Yes",
+            "license": "Apache-2.0",
+            "developer": "Yaal Coop",
+            "link": "https://scim2-flask.readthedocs.io"
+        },
+        {
+            "project_name": "scim2-fastapi",
+            "client": "No",
+            "server": "Yes",
+            "open_source": "Yes",
+            "license": "Apache-2.0",
+            "developer": "Yaal Coop",
+            "link": "https://scim2-fastapi.readthedocs.io"
+        },
+        {
+            "project_name": "scim2-sqlalchemy",
+            "client": "No",
+            "server": "Yes",
+            "open_source": "Yes",
+            "license": "Apache-2.0",
+            "developer": "Yaal Coop",
+            "link": "https://scim2-sqlalchemy.readthedocs.io"
         },
         {
             "project_name": "SimpleIdentityServer",
