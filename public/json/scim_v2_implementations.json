@@ -827,6 +827,15 @@
             "open_source": "Yes",
             "developer": "Stalwart Labs LLC",
             "link": "https://stalw.art/docs/auth/scim"
+        },
+        {
+            "project_name": "Canaille",
+            "client": "Yes",
+            "server": "Yes",
+            "open_source": "Yes",
+            "license": "MIT",
+            "developer": "Yaal Coop",
+            "link": "https://canaille.readthedocs.io"
         }
     ]
 }
